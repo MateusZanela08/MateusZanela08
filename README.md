@@ -1,27 +1,25 @@
-# Olá, eu sou o Mateus 👋
+# Mateus Zanela
 
-Estudante de **Análise e Desenvolvimento de Sistemas** na **Unisul**, me aventurando na programação.
-Gosto de criar sites e de entender a lógica por trás das coisas. Aqui ficam os projetos que vou construindo pelo caminho.
+**Desenvolvimento web e Java**  ·  Florianópolis, SC  ·  [LinkedIn](https://www.linkedin.com/in/mateus-zanela-79a5283b8/)
 
-## 🛠️ Tecnologias
+Curso **Análise e Desenvolvimento de Sistemas na UniSul** e trabalho no estoque da Farmácia Preço Popular, do Grupo CLAMED. Na loja, confiro mercadorias e participo de inventários. Nos meus projetos, gosto de pensar em como organizar informações para quem precisa tomar uma decisão rápida, como escolher um serviço ou encontrar um ponto de descarte.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Busco estágio em **desenvolvimento de software** ou **suporte de TI**. Minha previsão de conclusão do curso é junho de 2028.
 
-## 🚀 Projetos em destaque
+## Projetos web
 
-| Projeto | Sobre |
-|---|---|
-| ♻️ [**Descarte+**](https://github.com/MateusZanela08/Descarte-) | Projeto acadêmico de descarte consciente, doações e reaproveitamento de materiais. Protótipo responsivo com cadastro demonstrativo, ofertas, mapa e modos claro e escuro. HTML, CSS e JavaScript. |
-| 💈 [**site-barbearia-conrado**](https://github.com/MateusZanela08/site-barbearia-conrado) | Site real de uma barbearia de Florianópolis: responsivo, com tabela de preços, galeria, loja e agendamento pelo AppBarber. HTML, CSS e JavaScript puros. |
-| 🗺️ [**algoritmo-dijkstra**](https://github.com/MateusZanela08/algoritmo-dijkstra) | Caminho mais curto entre cidades com o algoritmo de Dijkstra, em Java. |
-| ☕ [**exercicios-java**](https://github.com/MateusZanela08/exercicios-java) | Meus exercícios de Java do curso, organizados por assunto: condicionais, laços, vetores e matrizes. |
+| Projeto e código | O que você encontra |
+| :--- | :--- |
+| [**Descarte+**](https://github.com/MateusZanela08/Descarte-) | Protótipo acadêmico para consultar ofertas de doação e localizar pontos de descarte. Inclui cadastro demonstrativo e temas claro e escuro. |
+| [**Conrado’s Barber**](https://github.com/MateusZanela08/site-barbearia-conrado) | Site responsivo de uma barbearia de Florianópolis com preços, galeria e acesso ao agendamento pelo AppBarber. [Visitar o site ↗](https://conradobarber.netlify.app) |
+| [**Projeto Acolhe**](https://github.com/MateusZanela08/projeto-acolhe) | Projeto em dupla no Senac com orientações sobre o El Niño e doações de roupas e cobertas na Grande Florianópolis. [Visitar o site ↗](https://mateuszanela08.github.io/projeto-acolhe/) |
 
-## 📚 Agora estou
+## Java e algoritmos
 
-- Cursando ADS na Unisul
-- Criando sites para negócios locais
-- Praticando lógica com Java e problemas do Beecrowd
+**[Qual é o caminho mais curto entre duas cidades?](https://github.com/MateusZanela08/algoritmo-dijkstra)** Implementei o algoritmo de Dijkstra em Java usando uma matriz para representar as distâncias entre seis cidades.
+
+Também reuni meus [exercícios de Java por assunto](https://github.com/MateusZanela08/exercicios-java), de entrada e saída de dados a laços, vetores e matrizes.
+
+## Tecnologias
+
+`Java`  `Python`  `JavaScript`  `HTML5`  `CSS3`  `APIs`  `Git`  `GitHub`
